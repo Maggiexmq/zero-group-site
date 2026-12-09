@@ -2,7 +2,7 @@
 layout: page
 title: Talks & Meetings
 permalink: /talks/
-description: Seminar series, hosted talks, and workshops.
+description: Seminar series and workshops.
 nav: true
 nav_order: 4
 ---
@@ -20,28 +20,6 @@ nav_order: 4
     <a href="https://www.youtube.com/@gameonseminars">YouTube</a>
   </div>
 </div>
-
-## Hosted talks
-
-<!-- Generated from _data/talks.yml (section "hosted"). -->
-{% if site.data.talks.hosted and site.data.talks.hosted.size > 0 %}
-<div class="table-responsive">
-<table class="zg-table">
-  <thead><tr><th>Date</th><th>Speaker</th><th>Talk</th></tr></thead>
-  <tbody>
-  {% for t in site.data.talks.hosted %}
-    <tr>
-      <td style="white-space: nowrap">{{ t.date | date: '%b %d, %Y' }}</td>
-      <td>{{ t.speaker }}{% if t.affiliation %}<br><span class="zg-facts">{{ t.affiliation }}</span>{% endif %}</td>
-      <td>{% if t.url %}<a href="{{ t.url }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}{% if t.place %}<br><span class="zg-facts">{{ t.place }}</span>{% endif %}</td>
-    </tr>
-  {% endfor %}
-  </tbody>
-</table>
-</div>
-{% else %}
-<div class="zg-empty">No hosted talks listed yet.</div>
-{% endif %}
 
 ## Workshop
 

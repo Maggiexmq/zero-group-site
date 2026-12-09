@@ -32,7 +32,7 @@ nav_order: 3
     <div class="zg-pi-text">
       <h3><a href="{{ pi.url }}">{{ pi.name }}</a></h3>
       <div class="zg-role">{{ pi.role }}</div>
-      <p>{{ pi.bio }}</p>
+      {% if pi.topic and pi.topic != empty %}<p class="zg-topic">{{ pi.topic | escape }}</p>{% endif %}
     </div>
   </div>
 </section>
@@ -53,7 +53,7 @@ nav_order: 3
           {% if m.url and m.url != '' %}<a href="{{ m.url }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}
         </div>
         {% if m.note and m.note != '' %}<div class="zg-note">{{ m.note }}</div>{% endif %}
-        {% if m.bio and m.bio != '' %}<p class="zg-bio">{{ m.bio }}</p>{% endif %}
+        {% if m.topic and m.topic != empty %}<p class="zg-topic">{{ m.topic | escape }}</p>{% endif %}
       </div>
     {% endfor %}
   </div>

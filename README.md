@@ -15,7 +15,6 @@ You can do everything in the browser: open a file on GitHub, click the **pencil 
 | Add a paper                        | paste the BibTeX entry into `_bibliography/papers.bib`                          |
 | Add, remove or reorder people      | `_data/people.yml`                                                              |
 | Add a person's photo               | upload it to `assets/img/people/`, then put the file name in `_data/people.yml` |
-| Add a hosted talk                  | `_data/talks.yml`, section `hosted`                                             |
 | Add a workshop                     | `_data/talks.yml`, section `workshops`                                          |
 | Change Game on! / group meeting    | `_pages/talks.md`                                                               |
 | Change open positions              | `_pages/join.md`                                                                |

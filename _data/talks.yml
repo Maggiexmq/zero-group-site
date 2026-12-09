@@ -1,15 +1,3 @@
-# Hosted talks shown on the Talks & Meetings page, newest first.
-# To add a talk, copy the example below, remove the "#" signs and fill it in:
-#
-# - date: 2026-11-20
-#   speaker: Speaker Name
-#   affiliation: University
-#   title: Talk title
-#   place: Room or Zoom link (optional)
-#   url: link to slides or recording (optional)
-
-hosted: []
-
 # Workshops organized by the group, newest first.
 workshops:
   - date: 7 Dec 2026

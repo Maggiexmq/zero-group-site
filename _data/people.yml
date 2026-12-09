@@ -4,6 +4,7 @@
 #   name:  full name (required)
 #   url:   personal page, LinkedIn or KTH profile (optional)
 #   note:  co-advisors, affiliation or years (optional)
+#   topic: short research topic (optional)
 #   image: photo file name in assets/img/people/ (optional; initials are shown if empty)
 # To move someone to alumni: cut their block and paste it under "Alumni".
 
@@ -12,9 +13,7 @@ pi:
   url: https://belgioio.github.io/
   role: Assistant Professor · Digital Futures Faculty · WASP Fellow
   image: giuseppe-belgioioso.jpg
-  bio: >
-    From 2021 to 2024, he was first a Postdoc and then a Senior Scientist at the Automatic Control Laboratory (ifA), ETH Zurich.
-    He received his PhD in automatic control from Eindhoven University of Technology in 2020, and his Bachelor's and Master's degrees from the University of Padova.
+  topic: Control, optimization, and game theory for complex systems and power grids
 
 groups:
   - title: Postdoctoral researchers
@@ -24,21 +23,22 @@ groups:
         url: https://www.linkedin.com/in/emilio-benenati/
         note: KTH & WASP
         image: emilio.jpg
-        bio: My research lies at the intersection of multi-agent model predictive control and game theory, with a focus on stability guarantees, design principles, and numerical methods for game-theoretic controllers.
+        topic: Multi-agent model predictive control and game-theoretic control
       - name: Andrea Martin
         url: https://andrea-martin.github.io/
         note: co-advised with Mikael Johansson
         image: andrea-martin.jpg
-        bio: My research interests lie at the intersection of control theory, optimization, and machine learning.
+        topic: Learning to optimize for real-time control and multi-agent coordination
       - name: Yue Han
         url: https://www.linkedin.com/in/yue-han-722213307/
         note: with Jelena Zdravkovic & Abbas Dashtimanesh
         image: yue-han.jpg
+        topic: Digital twins and risk-informed decision support for green shipping
       - name: Liquan Lin
         url: https://www.kth.se/profile/liquan
         note: co-advised with Qianwen Xu
         image: liquan-lin.jpg
-        bio: His current research interests lie at the intersection of output regulation theory and feedback optimization, with a focus on data-driven methods and their applications to power systems.
+        topic: Data-driven feedback optimization and output regulation for power systems
 
   - title: Doctoral students
     short: PhD students # label in the page's section menu
@@ -47,26 +47,32 @@ groups:
         url: https://www.linkedin.com/in/tihanyidani/
         note: co-advised with Dimos Dimarogonas
         image: daniel-tihanyi.jpg
+        topic: Game-theoretic incentive design and control for mobility systems
       - name: Tommaso Zaccherini
         url: https://www.kth.se/profile/tommasoz
         note: co-advised with Siyuan Liu & Dimos Dimarogonas
         image: tommaso-zaccherini.jpg
+        topic: Observer-based control for multi-agent systems
       - name: Jonas Matt
         url: https://jgmatt.github.io/
         note: ETH · co-advised with Saverio Bolognani & Florian Dörfler
         image: jonas-matt.jpg
+        topic: Incentive design and inverse optimization for power systems
       - name: Lisa Innocenti Uccini
         url: https://www.linkedin.com/in/lisa-innocenti-uccini-b44b24225/
         note: co-advised with Mikael Johansson
         image: lisa-innocenti-uccini.jpg
+        topic: Learning to optimize peer-to-peer energy market clearing
       - name: Joas Kahlert
         url: https://www.kth.se/profile/kahlert
         note: co-advised with Jonas Mårtensson
         image: joas-kahlert.jpg
+        topic: Operational planning and scheduling for electrified transport networks
       - name: Manqi (Maggie) Xu
         url: https://www.linkedin.com/in/manqi-maggie-xu-491956281/
         note: co-advised with Henrik Sandberg
         image: manqi-xu.jpg
+        topic: Game-theoretic market design for peer-to-peer energy trading
 
   - title: Research assistants
     short: Research assistants # label in the page's section menu
@@ -75,6 +81,7 @@ groups:
         url: https://www.linkedin.com/in/jinyu-han-891656313/
         note: KTH & Digital Futures
         image: jinyu-han.jpg
+        topic: Adaptive online feedback optimization for power systems
       - name: Theresa Johansson
         url: https://www.linkedin.com/in/theresa-johansson-b616a83a9/
         note:
@@ -87,10 +94,12 @@ groups:
         url: https://scholar.google.com/citations?user=eXdKzcUAAAAJ
         note: IMT Lucca · summer 2026
         image:
+        topic: Data-efficient optimization for intelligent infrastructure
       - name: Gianluca Bianchin
         url: https://gianlucabi.github.io/
         note: UCLouvain · summer 2025
         image:
+        topic: Data-driven control and time-varying optimization
 
   - title: Alumni
     short: Alumni # label in the page's section menu
@@ -99,3 +108,4 @@ groups:
         url: https://shall-research.moneta.studio/
         note: PhD, ETH, June 2026 · with Dominic Liao-McPherson & Florian Dörfler
         image: sophie-hall.jpg
+        topic: Receding-horizon games and model predictive control
