@@ -94,12 +94,6 @@ a.zg-card:hover {
   margin-left: 0.4rem;
 }
 
-.zg-status.zg-tbd {
-  border-style: dashed;
-  border-color: var(--global-text-color-light);
-  color: var(--global-text-color-light);
-}
-
 .zg-facts {
   font-size: 0.9rem;
   color: var(--global-text-color-light);
@@ -323,26 +317,51 @@ html {
   }
 }
 
-/* Tables (hosted talks, workshops) */
-.zg-table {
-  width: 100%;
-  font-size: 0.95rem;
+/* Workshop program */
+.zg-workshop header {
+  padding-bottom: 1rem;
 }
 
-.zg-table th {
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--global-text-color-light);
-  font-weight: 500;
+.zg-workshop header p {
+  margin-bottom: 0.4rem;
 }
 
-.zg-table td,
-.zg-table th {
-  padding: 0.5rem 0.8rem 0.5rem 0;
-  border-bottom: 1px solid var(--global-divider-color);
-  vertical-align: top;
+.zg-workshop h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
 }
+
+.zg-workshop-talks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.zg-workshop-talks li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.8rem 0;
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.zg-workshop-talks li > div:first-child {
+  flex: 1 1 25rem;
+  min-width: 0;
+}
+
+.zg-workshop-talks .zg-tags {
+  margin: 0;
+}
+
+.zg-workshop-talks li:last-child {
+  padding-bottom: 0;
+}
+
+/* Hosted talks table */
 
 .zg-empty {
   padding: 0.8rem 1rem;
