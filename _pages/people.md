@@ -20,8 +20,8 @@ nav_order: 3
   {% endfor %}
 </nav>
 
-<section class="zg-people-section" id="pi">
-  <h2 class="zg-people-title">Principal investigator</h2>
+<section class="zg-page-section" id="pi">
+  <h2 class="zg-section-title">Principal investigator</h2>
   <div class="zg-pi-card">
     {% if pi.image and pi.image != '' %}
       <img class="zg-avatar zg-avatar-lg" src="{{ '/assets/img/people/' | append: pi.image | relative_url }}" alt="{{ pi.name }}">
@@ -38,8 +38,8 @@ nav_order: 3
 </section>
 
 {% for group in site.data.people.groups %}
-<section class="zg-people-section" id="{{ group.title | slugify }}">
-  <h2 class="zg-people-title">{{ group.title }} <span class="zg-count">{{ group.members | size }}</span></h2>
+<section class="zg-page-section" id="{{ group.title | slugify }}">
+  <h2 class="zg-section-title">{{ group.title }} <span class="zg-count">{{ group.members | size }}</span></h2>
   <div class="zg-people">
     {% for m in group.members %}
       <div class="zg-person">
