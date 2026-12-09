@@ -2,7 +2,7 @@
 layout: about
 title: Home
 permalink: /
-subtitle: KTH Royal Institute of Technology · Division of Decision and Control Systems
+subtitle: 'KTH Royal Institute of Technology · <a href="https://www.kth.se/dcs/">Division of Decision and Control Systems</a>'
 
 selected_papers: false # no paper list on the Home page
 social: true # contact icons and address at the bottom of the page (edit _data/socials.yml and contact_note in _config.yml)
@@ -21,11 +21,8 @@ latest_posts:
 <div class="zg-section" style="margin-top:0">
   <h2>Who we are</h2>
   <p>Zero Group is part of the Division of Decision and Control Systems at KTH Royal Institute of Technology in Stockholm. The group is led by Assistant Professor <a href="https://belgioio.github.io/">Giuseppe Belgioioso</a> and brings together PhD students, postdocs and research assistants working at the meeting point of automatic control, optimization and game theory.</p>
+  <p>Our research focuses on the interplay of automatic control, optimization, and game theory, with applications to complex systems, especially large-scale infrastructures such as electrical power grids and transportation networks. Our goal is to improve their efficiency, reliability, and fairness.</p>
 </div>
-
-<p class="zg-lead">
-Our research focuses on the interplay of automatic control, optimization, and game theory, with applications to complex systems, especially large-scale infrastructures such as electrical power grids and transportation networks. Our goal is to improve their efficiency, reliability, and fairness.
-</p>
 
 <div class="zg-btns">
   <a class="zg-btn zg-btn-primary" href="{{ '/research/' | relative_url }}">Our research</a>
