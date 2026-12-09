@@ -12,7 +12,6 @@ hosted: []
 
 # Workshops organized by the group, newest first.
 workshops:
-  - date: Jul 2026
-    title: Systems Theory of Optimization, Learning, and Control Algorithms
-    venue: Workshop at ECC 2026, Reykjavík, with 48 registered participants
-    url: https://sites.google.com/view/sta-ecc-2026-workshop/home
+  - date: 7 Dec 2026
+    title: Bridging Control, Optimization, and Energy Systems
+    venue: Joint workshop with Qianwen Xu’s research group at KTH, Stockholm
