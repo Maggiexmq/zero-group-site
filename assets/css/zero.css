@@ -284,7 +284,7 @@ html {
   margin-top: 0.2rem;
 }
 
-.zg-bio {
+.zg-topic {
   font-size: 0.92rem;
   line-height: 1.55;
   margin: 0.6rem 0 0;
@@ -360,8 +360,6 @@ html {
 .zg-workshop-talks li:last-child {
   padding-bottom: 0;
 }
-
-/* Hosted talks table */
 
 .zg-empty {
   padding: 0.8rem 1rem;
