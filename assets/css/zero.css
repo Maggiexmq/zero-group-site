@@ -317,6 +317,10 @@ html {
   padding-bottom: 1rem;
 }
 
+.zg-workshop header h3 {
+  font-weight: 700;
+}
+
 .zg-workshop header p {
   margin-bottom: 0.4rem;
 }
