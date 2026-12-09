@@ -14,4 +14,17 @@ hosted: []
 workshops:
   - date: 7 Dec 2026
     title: Bridging Control, Optimization, and Energy Systems
-    venue: Joint workshop with Qianwen Xu’s research group at KTH, Stockholm
+    venue: KTH, Stockholm
+    organizers: Joint workshop with Qianwen Xu’s research group
+    # Add a slides_url to each talk once its slides are available.
+    talks:
+      - speaker: Liquan Lin
+        title: "Online Feedback Optimization Under Time-Varying Disturbances: From Power-System Control to Output Regulation"
+      - speaker: Libei Sun
+        title: "Resource-Aware Nonlinear Control Under Uncertainty: From Communication Efficiency to Safety and Performance"
+      - speaker: Manqi Xu
+        title: "Rethinking Peer-to-Peer Energy Trading: When Is Bilateral Trading a Pooled Game?"
+      - speaker: Lisa Innocenti Uccini
+        title: Learning to Clear Peer-to-Peer Energy Markets
+      - speaker: Jingxiang Wang
+        title: Decision-Making Mechanisms for Vehicle-to-Grid Ancillary Services under Multiple Uncertainties

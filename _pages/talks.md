@@ -2,7 +2,7 @@
 layout: page
 title: Talks & Meetings
 permalink: /talks/
-description: Regular seminars and meetings, hosted talks, and workshops.
+description: Seminar series, hosted talks, and workshops.
 nav: true
 nav_order: 4
 ---
@@ -19,11 +19,6 @@ nav_order: 4
     <a href="https://gameonseminars.info/">All talks and mailing list</a>
     <a href="https://www.youtube.com/@gameonseminars">YouTube</a>
   </div>
-</div>
-
-<div class="zg-card" style="margin-top: 1rem">
-  <h3>Group meeting <span class="zg-status zg-tbd">Details to be added</span></h3>
-  <p>Regular internal meeting of the group. Schedule, room and format to be added.</p>
 </div>
 
 ## Hosted talks
@@ -48,16 +43,32 @@ nav_order: 4
 <div class="zg-empty">No hosted talks listed yet.</div>
 {% endif %}
 
-## Workshops we organize
+## Workshop
 
-<!-- Generated from _data/talks.yml (section "workshops"). -->
-<table class="zg-table">
-  <tbody>
-  {% for w in site.data.talks.workshops %}
-    <tr>
-      <td style="white-space: nowrap; width: 7rem">{{ w.date }}</td>
-      <td>{% if w.url %}<a href="{{ w.url }}"><strong>{{ w.title }}</strong></a>{% else %}<strong>{{ w.title }}</strong>{% endif %}<br><span class="zg-facts">{{ w.venue }}</span></td>
-    </tr>
-  {% endfor %}
-  </tbody>
-</table>
+{% for workshop in site.data.talks.workshops %}
+<article class="zg-card zg-workshop">
+  <header>
+    <p class="zg-facts">{{ workshop.date | escape }} · {{ workshop.venue | escape }}</p>
+    <h3>{% if workshop.url %}<a href="{{ workshop.url | escape }}">{{ workshop.title | escape }}</a>{% else %}{{ workshop.title | escape }}{% endif %}</h3>
+    {% if workshop.organizers %}<p>{{ workshop.organizers | escape }}</p>{% endif %}
+  </header>
+  {% if workshop.talks.size > 0 %}
+  <h4>Talks</h4>
+  <ul class="zg-workshop-talks">
+    {% for talk in workshop.talks %}
+    <li>
+      <div>
+        <div class="zg-facts">{{ talk.speaker | escape }}</div>
+        <strong>{{ talk.title | escape }}</strong>
+      </div>
+      {% if talk.slides_url and talk.slides_url != empty %}
+      <div class="zg-tags">
+        <a href="{{ talk.slides_url | escape }}" aria-label="Slides for {{ talk.title | escape }}">Slides</a>
+      </div>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+</article>
+{% endfor %}
